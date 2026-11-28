@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [0.8.0] - 10/Nov/2026
+## [0.8.0] - 29/Nov/2026
 
 #### Updates
 * [#44](https://github.com/zappee/spring-box/issues/44): Rename the project name from Gombi to Spring Box.
