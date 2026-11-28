@@ -987,17 +987,7 @@ In Spring Box, Grafana acts as the visual monitoring layer, giving you instant i
   * **Default Credentials:** The default login credentials are `admin` / `password`.
   * **Ready-to-Use Image Renderer:** While Grafana does not include image rendering out of the box, Spring Box comes with the Grafana Image Renderer pre-configured and ready to convert dashboards and panels into static PNG snapshots for alerts and sharing. <img src="docs/images/icons/icon-code.png" /> [View sample PNG](docs/images/grafana-remal-box-dashboard-screenshot.png)
     
-    https://github.com/user-attachments/assets/33fa13df-9734-4778-b48b-1e2952174fe1
-    
-    xx
-
     ![Grafana Dashboard Demo](docs/videos/grafana-dashboard-demo.webp)
-
-
-    <video autoplay loop muted playsinline width="100%">
-      <source src="{{ '/assets/videos/menu/virtualization/docker/spring-box/grafana-dashboard-demo.mp4' | relative_url }}" type="video/mp4">
-      Your browser does not support the video tag.
-    </video>
 
     All network traffic behind these charts comes from the [traffic generator script](https://github.com/zappee/spring-box/blob/65-update-readme/projects/bin/traffic-generator.sh){: .src-link target="_blank" rel="noopener" },
     For details on setting up the underlying Docker environment, see [Running the Spring Boot Demo](#20-running-the-spring-boot-demo).
