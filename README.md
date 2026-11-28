@@ -989,7 +989,7 @@ In Spring Box, Grafana acts as the visual monitoring layer, giving you instant i
     
     ![Grafana Dashboard Demo](docs/videos/grafana-dashboard-demo.webp)
 
-    All network traffic behind these charts comes from the [traffic generator script](https://github.com/zappee/spring-box/blob/65-update-readme/projects/bin/traffic-generator.sh){: .src-link target="_blank" rel="noopener" },
+    All network traffic behind these charts comes from the <img src="docs/images/icons/icon-code.png" /> [traffic generator script](projects/bin/traffic-generator.sh).
     For details on setting up the underlying Docker environment, see [Running the Spring Boot Demo](#20-running-the-spring-boot-demo).
 
 Here is a typical Docker Compose configuration:
