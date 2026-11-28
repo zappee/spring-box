@@ -37,16 +37,22 @@ ENV IMAGE_NAME="${IMAGE_NAME}" \
     PROMETHEUS_PROTOCOL="https" \
     \
     GRAFANA_INSTALL_KIT="grafana-enterprise_13.3.0_40412481033_linux_amd64.tar.gz" \
-    GRAFANA_HOME="/opt/grafana" \
     GRAFANA_PROTOCOL="https" \
     GRAFANA_PORT=3000 \
-    GRAFANA_CUSTOM_CONFIG="/opt/grafana/conf/custom.ini" \
-    GRAFANA_PROVISIONING="/opt/grafana/conf/provisioning" \
-    GRAFANA_STORAGE="/opt/grafana/data" \
-    GRAFANA_LOG_DIR="/var/log/grafana" \
-    GRAFANA_PLUGINS="/opt/grafana/data/plugins" \
     GRAFANA_USER="admin" \
-    GRAFANA_PASSWORD="password"
+    GRAFANA_PASSWORD="password" \
+    GRAFANA_HOME="/opt/grafana"
+
+ENV GRAFANA_CUSTOM_CONFIG="${GRAFANA_HOME}/conf/custom.ini" \
+    GRAFANA_PROVISIONING_DIR="${GRAFANA_HOME}/conf/provisioning" \
+    GRAFANA_STORAGE_DIR="${GRAFANA_HOME}/data" \
+    GRAFANA_PLUGINS_DIR="${GRAFANA_HOME}/data/plugins" \
+    GRAFANA_DASHBOARDS_DIR="${GRAFANA_HOME}/dashboards" \
+    GRAFANA_LOG_DIR="/var/log/grafana" \
+    \
+    GRAFANA_IMAGE_RENDERER_BIN="grafana-image-renderer-linux-amd64-5.12.11" \
+    GRAFANA_IMAGE_RENDERER_PORT="8081" \
+    GRAFANA_IMAGE_RENDERER_TOKEN="secret-render-token"
 
 # Image metadata labels
 LABEL "com.remal.image.name"="${IMAGE_NAME}" \
@@ -75,7 +81,14 @@ RUN set -ue; \
 # --- Final image stage ---
 FROM base-${BUILD_TYPE} AS final
 RUN set -ue; \
-    mkdir -p "${GRAFANA_STORAGE}" "${GRAFANA_LOG_DIR}" "${GRAFANA_PLUGINS}"
+    mkdir -p "${GRAFANA_STORAGE_DIR}" "${GRAFANA_LOG_DIR}" "${GRAFANA_PLUGINS_DIR}" "${GRAFANA_DASHBOARDS_DIR}"
 
-COPY container-scripts/grafana-functions.sh /
+# Install system tools required by Grafana Image Renderer
+RUN set -ue; \
+    apk add --no-cache chromium nss freetype harfbuzz ca-certificates ttf-freefont udev
+
 COPY config/custom.ini "${GRAFANA_CUSTOM_CONFIG}"
+COPY config/provisioning/dashboards/default.yaml "${GRAFANA_PROVISIONING_DIR}/dashboards/"
+COPY dashboards/*.json "${GRAFANA_DASHBOARDS_DIR}/"
+COPY container-scripts/grafana-functions.sh /
+COPY "bin/${GRAFANA_IMAGE_RENDERER_BIN}" "${GRAFANA_HOME}/bin"

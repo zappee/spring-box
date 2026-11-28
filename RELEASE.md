@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [0.8.0] - 10/Nov/2026
+## [0.8.0] - 29/Nov/2026
 
 #### Updates
 * [#44](https://github.com/zappee/spring-box/issues/44): Rename the project name from Gombi to Spring Box.
@@ -31,9 +31,18 @@ All notable changes to this project will be documented in this file.
 * [#79](https://github.com/zappee/spring-box/issues/79): Update `HashiCorp Vault 1.21.4` to `2.2.1`.
 * [#81](https://github.com/zappee/spring-box/issues/81): Update `Prometheus 3.10.0` to `3.16.0`.
 * [#80](https://github.com/zappee/spring-box/issues/80): Update `Grafana 12.4.0` to `13.3.0`.
+* [#65](https://github.com/zappee/spring-box/issues/65): Update all `README.md` files to reflect the features of the current release.
+* [#86](https://github.com/zappee/spring-box/issues/86): Install grafana-image-renderer in `springbox-grafana` image.
+* [#87](https://github.com/zappee/spring-box/issues/87): Change the refresh interval from 15 sec to 1 sec in the Prometheus job.
+* [#89](https://github.com/zappee/spring-box/issues/89): Add a demo Grafana dashboard.
+* [#90](https://github.com/zappee/spring-box/issues/90): `springbox-openjdk-21-postgres-runner` fails if there is no `*.jar` in the `/jar-to-run` directory
+* [#91](https://github.com/zappee/spring-box/issues/91): Configure root Docker `volume` paths in the demo project's `compose.yml`.
+* [#92](https://github.com/zappee/spring-box/issues/92): Add Grafana Dashboard Demo video.
 
-#### Deprecated
-* [#51](https://github.com/zappee/spring-box/issues/51), **Update Java sample project**: The dependencies for the Java projects ([spring-box/projects](https://github.com/zappee/spring-box/tree/main/projects)) are currently outdated. As a solo maintainer, I cannot prioritize updating them at this time. Contributions and Pull Requests to update these examples are highly welcome!
+
+#### Major Known Issues
+* [#51](https://github.com/zappee/spring-box/issues/51), **Update Java sample project:** The dependencies for the Java projects ([spring-box/projects](https://github.com/zappee/spring-box/tree/main/projects)) are currently outdated. As a solo maintainer, I cannot prioritize updating them at this time. Contributions and Pull Requests to update these examples are highly welcome!
+* [#85](https://github.com/zappee/spring-box/issues/85), **Environment variables in compose.yml are ignored at runtime, only applied during image build:** Most environment variables are currently evaluated only during the Docker image build (`docker build`), making it impossible to override them at container runtime via `compose.yml`. While a few variables work dynamically when starting the container, most remain locked to the values set at build time.
 
 ## [0.7.1] - 27/Aug/2026
 
