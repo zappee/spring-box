@@ -281,8 +281,8 @@ _Use this container to deploy and run your Java application as executable JAR._
 * **Prometheus analytics and visualization platform:** Features pre-configured visualization dashboards that transform raw metrics collected by Prometheus into real-time, intuitive charts.
 
   <div>
-    <img src="docs/images/prometheus_kafka-consumer-total.png" alt="Prometheus chart" />
-    <img src="docs/images/prometheus_method-calls-total.png" alt="Prometheus table" />
+    <img src="docs/images/prometheus_kafka-consumer-total.png" alt="Prometheus chart" style="width: 49%;" />
+    <img src="docs/images/prometheus_method-calls-total.png" alt="Prometheus table" style="width: 49%;" />
   </div>
 
 Here is a typical `springbox-openjdk-runner` container configuration.
@@ -535,8 +535,8 @@ _Orchestrate your Docker container dependencies accordingly using `entrypoint: [
   * **Dynamic Application Configuration:** Key/Value pairs defined in <img src="docs/images/icons/icon-code.png" /> [config.properties](projects/springbox-welcome-service/src/main/resources/config.properties) are automatically inserted into the Consul Key/Value Store during container startup, allowing the Spring Boot application to read them immediately.
 
     <div>
-      <img src="docs/images/hashicorp-consul-kv-store-1.png" alt="HashiCorp Consul K/V Store 1" width="49%" />
-      <img src="docs/images/hashicorp-consul-kv-store-2.png" alt="HashiCorp Consul K/V Store 2" width="49%" />
+      <img src="docs/images/hashicorp-consul-kv-store-1.png" alt="HashiCorp Consul K/V Store 1" style="width: 49%;" />
+      <img src="docs/images/hashicorp-consul-kv-store-2.png" alt="HashiCorp Consul K/V Store 2" style="width: 49%;" />
     </div>
 
 Here is a typical `springbox-hashicorp-consul` container configuration:
