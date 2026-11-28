@@ -572,11 +572,10 @@ consul:
   * **CONSUL_CONFIG_DIR** (default: `/tmp/consul-config`): Directory path containing Consul's .json configuration files loaded at startup.
   * **CONSUL_DATA_DIR** (default: `/tmp/consul-data`): The directory path where Consul persists its runtime state, including Key/Value Store entries, registered services, and cluster metadata.
 
-### 13) <span class="rect-space color-infra"></span> HashiCorp Vault Image
-Image name: `springbox-vault`
-{: .docker-link }
+### 13) <img src="docs/images/icons/box-infra.png" width="16" height="20" /> HashiCorp Vault Image
+<img src="docs/images/icons/logo-docker.png"> Image name: `springbox-vault`
 
-[Source Code](https://github.com/zappee/spring-box/tree/main/docker/infrastructure/hcp-vault){: .src-link target="_blank" rel="noopener" }
+<img src="docs/images/icons/icon-code.png" /> [Source Code](docker/infrastructure/hcp-vault)
 
 Vault image is an extends of [Spring Box Base image](#7--the-spring-box-base-image) by adding a pre-installed, and ready-to-use HashiCorp Vault on top of that image.
 
@@ -615,8 +614,8 @@ vault:
 ```
 
 The following Docker Compose file provides a complete example of how to run HashiCorp Vault within the Spring Box environment:
-* Docker Compose file: [compose.yml](https://github.com/zappee/spring-box/blob/main/docker/infrastructure/hcp-vault/compose.yml){: .src-link target="_blank" rel="noopener" }
-* Environment file: [remal.com.env](https://github.com/zappee/spring-box/blob/main/docker/infrastructure/hcp-vault/remal.com.env){: .src-link target="_blank" rel="noopener" }
+* Docker Compose file: <img src="docs/images/icons/icon-code.png" /> [compose.yml](docker/infrastructure/hcp-vault/compose.yml)
+* Environment file: <img src="docs/images/icons/icon-code.png" /> [remal.com.env](docker/infrastructure/hcp-vault/remal.com.env)
 
 To start the complete environment, run:
 
