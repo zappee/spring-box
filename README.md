@@ -534,17 +534,6 @@ _Orchestrate your Docker container dependencies accordingly using `entrypoint: [
 
   * **Dynamic Application Configuration:** Key/Value pairs defined in <img src="docs/images/icons/icon-code.png" /> [config.properties](projects/springbox-welcome-service/src/main/resources/config.properties) are automatically inserted into the Consul Key/Value Store during container startup, allowing the Spring Boot application to read them immediately.
 
-    <table border="0">
-      <tr>
-        <td width="50%" align="center" valign="middle">
-          <img src="docs/images/hashicorp-consul-kv-store-1.png" width="100%" />
-        </td>
-        <td width="50%" align="center" valign="middle">
-          <img src="docs/images/hashicorp-consul-kv-store-2.png" width="100%" />
-        </td>
-      </tr>
-    </table>
-
     <div>
       <img src="docs/images/hashicorp-consul-kv-store-1.png" alt="HashiCorp Consul K/V Store 1" width="49%" />
       <img src="docs/images/hashicorp-consul-kv-store-2.png" alt="HashiCorp Consul K/V Store 2" width="49%" />
