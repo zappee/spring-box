@@ -988,6 +988,11 @@ In Spring Box, Grafana acts as the visual monitoring layer, giving you instant i
   * **Ready-to-Use Image Renderer:** While Grafana does not include image rendering out of the box, Spring Box comes with the Grafana Image Renderer pre-configured and ready to convert dashboards and panels into static PNG snapshots for alerts and sharing. <img src="docs/images/icons/icon-code.png" /> [View sample PNG](docs/images/grafana-remal-box-dashboard-screenshot.png)
     
     https://github.com/user-attachments/assets/33fa13df-9734-4778-b48b-1e2952174fe1
+    
+    xx
+
+    ![Grafana Dashboard Demo](docs/videos/grafana-dashboard-demo.webp)
+
 
     <video autoplay loop muted playsinline width="100%">
       <source src="{{ '/assets/videos/menu/virtualization/docker/spring-box/grafana-dashboard-demo.mp4' | relative_url }}" type="video/mp4">
