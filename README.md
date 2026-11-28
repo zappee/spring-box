@@ -487,11 +487,10 @@ hello-service-1:
 
   * **/var/lib/postgresql/data:** Maps the standard, internal directory where PostgreSQL expects to write its data, tables, and system catalogs. It guarantees your PostgreSQL data persists even if the container is stopped, deleted, or upgraded.
 
-### 11) <span class="rect-space color-app"></span> Java Omni Runtime Image
-Image name: `springbox-openjdk-omni-runner`
-{: .docker-link }
+### 11) <img src="docs/images/icons/box-app.png" width="16" height="20" /> Java Omni Runtime Image
+<img src="docs/images/icons/logo-docker.png"> Image name: `springbox-openjdk-omni-runner`
 
-[Source Code](https://github.com/zappee/spring-box/tree/main/docker/application/java-omni-runner){: .src-link target="_blank" rel="noopener" }
+<img src="docs/images/icons/icon-code.png" /> [Source Code](docker/application/java-omni-runner)
 
 The platform currently supports production-ready Omni Runners with an embedded PostgreSQL database server exclusively for OpenJDK 21.
 
