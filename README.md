@@ -131,10 +131,7 @@ This lets start-ups and small-to-medium teams to eliminate configuration overhea
 ### 7) <img src="docs/images/icons/box-base.png" width="16" height="20" /> The Spring-Box Base Image
 <img src="docs/images/icons/logo-docker.png"> Image name: `springbox-base`
 
-<a href="docker/base/base">
-  <img src="docs/images/icons/icon-code.png" /> Source Code
-</a>
-<br><br>
+<img src="docs/images/icons/icon-code.png" /> [Source Code](docker/base/base)
 
 This ultra-minimal `Base image` serves as the foundation for the entire **Remal Spring Box** ecosystem.
 It contains only essential system utilities and bootstrap configurations.
