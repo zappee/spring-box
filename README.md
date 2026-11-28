@@ -642,11 +642,10 @@ docker compose --env-file=remal.com.env up
   * **VAULT_LOG** (default: `/var/log/vault.log`): File path where Vault writes standard operational and server runtime logs.
   * **VAULT_AUDIT_LOG** (default: `/var/log/vault-audit.log`): File path where Vault's audit device records detailed logs of every incoming request and outgoing response for security auditing.
 
-### 14) <span class="rect-space color-infra"></span> Hazelcast Cache Platform
-Image name: `springbox-hazelcast`
-{: .docker-link }
+### 14) <img src="docs/images/icons/box-infra.png" width="16" height="20" /> Hazelcast Cache Platform
+<img src="docs/images/icons/logo-docker.png"> Image name: `springbox-hazelcast`
 
-[Source Code](https://github.com/zappee/spring-box/tree/main/docker/infrastructure/hazelcast-platform){: .src-link target="_blank" rel="noopener" }
+<img src="docs/images/icons/icon-code.png" /> [Source Code](docker/infrastructure/hazelcast-platform)
 
 This image is built on top of the [OpenJDK 21 Core Runtime image](#9--java-runner-images) by adding a pre-installed, ready-to-use Hazelcast Platform.
 
