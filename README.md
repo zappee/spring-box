@@ -15,7 +15,7 @@
 * [4) The Remal Solution](#4-the-remal-solution)
 * [5) Key Benefits](#5-key-benefits)
 * [6) Docker Containers in the Spring Box Ecosystem](#6-docker-containers-in-the-spring-box-ecosystem)
-* [7) <img src="docs/images/icons/box-base.png" width="16" height="20" /> The Spring Box Base Image](#7-the-spring-box-base-image)
+* [7) <img src="docs/images/icons/box-base.png" width="14" height="14" /> The Spring Box Base Image](#7-the-spring-box-base-image)
 * [8)  Java Core Runtime Images](#8-java-core-runtime-images)
 * [9)  Java Runner Images](#9-java-runner-images)
 * [10)  Java Runtime with an embedded PostgreSQL server Images](#10-java-runtime-with-an-embedded-postgresql-server-images)
