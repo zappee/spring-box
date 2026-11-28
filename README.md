@@ -399,11 +399,10 @@ The repository contains distinct shell scripts dedicated to configuring the runt
 
 These scripts handle the specific paths, environment variables, and configurations unique to each Java version during the image build phase.
 
-### 10) <span class="rect-space color-app"></span> Java Runtime with an embedded PostgreSQL server Images
-Image name: `springbox-openjdk-postgres-runner`
-{: .docker-link }
+### 10) <img src="docs/images/icons/box-app.png" width="16" height="20" /> Java Runtime with an embedded PostgreSQL server Images
+<img src="docs/images/icons/logo-docker.png"> Image name: `springbox-openjdk-postgres-runner`
 
-[Source Code](https://github.com/zappee/spring-box/tree/main/docker/application/java-postgres-runner){: .src-link target="_blank" rel="noopener" }
+<img src="docs/images/icons/icon-code.png" /> [Source Code](docker/application/java-postgres-runner)
 
 The platform supports production-ready Runners with an embedded PostgreSQL database server for OpenJDK 21 and 25.
 
