@@ -647,7 +647,7 @@ docker compose --env-file=remal.com.env up
 
 <img src="docs/images/icons/icon-code.png" /> [Source Code](docker/infrastructure/hazelcast-platform)
 
-This image is built on top of the [OpenJDK 21 Core Runtime image](#9--java-runner-images) by adding a pre-installed, ready-to-use Hazelcast Platform.
+This image is built on top of the [OpenJDK 21 Core Runtime image](#8--java-core-runtime-images) by adding a pre-installed, ready-to-use Hazelcast Platform.
 
 Hazelcast Platform is an open-source, distributed in-memory computing and caching platform designed to deliver ultra-low-latency data access and real-time stream processing across clustered environments.
 In microservices architectures like Spring Box, it acts as a fast, scalable data grid that reduces database load and keeps shared application state synchronized across nodes and applications especially when using horizontal scaling to run multiple instances of the same service.
@@ -749,7 +749,7 @@ And the corresponding `application.properties` file to configure the Spring Boot
 
 <img src="docs/images/icons/icon-code.png" /> [Source Code](docker/infrastructure/easy-rsa-pki)
 
-This image is built on top of the [OpenJDK 17 Core Runtime image](#9--java-runner-images) and includes a pre-installed, ready-to-use _Easy-RSA_ utility for managing Public Key Infrastructure (PKI).
+This image is built on top of the [OpenJDK 17 Core Runtime image](#8--java-core-runtime-images) and includes a pre-installed, ready-to-use _Easy-RSA_ utility for managing Public Key Infrastructure (PKI).
 
 [Easy-RSA](https://github.com/OpenVPN/easy-rsa) is a lightweight, open-source command-line utility built on top of `OpenSSL` that simplifies the creation and management of a Public Key Infrastructure (PKI) and Certificate Authority (CA).
 Instead of running complex, error-prone OpenSSL commands manually, Easy-RSA provides straightforward scripts to initialize a root CA, generate private keys, issue TLS/SSL certificates, and manage certificate revocations.
@@ -852,7 +852,7 @@ Image name: `springbox-tomcat-10`
 
 [Source Code](https://github.com/zappee/spring-box/tree/main/docker/infrastructure/tomcat-10){: .src-link target="_blank" rel="noopener" }
 
-This image is built on top of the [OpenJDK 11 Core Runtime image](#9--java-runner-images) and includes a pre-installed, pre-configured Apache Tomcat 10 server.
+This image is built on top of the [OpenJDK 11 Core Runtime image](#8--java-core-runtime-images) and includes a pre-installed, pre-configured Apache Tomcat 10 server.
 
 Apache Tomcat 10 is an open-source, lightweight Java servlet container and HTTP web server.
 In the _Spring Box_ ecosystem, it serves as a dedicated runtime environment for hosting and serving Java web archives (`.war`) and web-based applications over HTTP and HTTPS.
