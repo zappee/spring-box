@@ -744,15 +744,14 @@ And the corresponding `application.properties` file to configure the Spring Boot
   * **HAZELCAST_CLUSTER_NAME** (default: `springbox-dev`): Unique name assigned to the Hazelcast cluster. Only nodes and Spring Boot clients configured with the exact same cluster name can discover each other and join the grid.
   * **HAZELCAST_CLUSTER_MEMBERS** (default: `NA`): Comma-separated list of hostnames or IP addresses (with optional ports, e.g., `hazelcast-1:5701,hazelcast-2:5701`) used for TCP/IP static cluster discovery. When left empty, the node starts as a standalone single-member cluster.
 
-### 15) <span class="rect-space color-infra"></span> Private Certificate Authority (PKI) Server
-Image name: `springbox-private-ca`
-{: .docker-link }
+### 15) <img src="docs/images/icons/box-infra.png" width="16" height="20" /> Private Certificate Authority (PKI) Server
+<img src="docs/images/icons/logo-docker.png"> Image name: `springbox-private-ca`
 
-[Source Code](https://github.com/zappee/spring-box/tree/main/docker/infrastructure/easy-rsa-pki){: .src-link target="_blank" rel="noopener" }
+<img src="docs/images/icons/icon-code.png" /> [Source Code](docker/infrastructure/easy-rsa-pki)
 
 This image is built on top of the [OpenJDK 17 Core Runtime image](#9--java-runner-images) and includes a pre-installed, ready-to-use _Easy-RSA_ utility for managing Public Key Infrastructure (PKI).
 
-[Easy-RSA](https://github.com/OpenVPN/easy-rsa){: target="_blank" rel="noopener" } is a lightweight, open-source command-line utility built on top of `OpenSSL` that simplifies the creation and management of a Public Key Infrastructure (PKI) and Certificate Authority (CA).
+[Easy-RSA](https://github.com/OpenVPN/easy-rsa) is a lightweight, open-source command-line utility built on top of `OpenSSL` that simplifies the creation and management of a Public Key Infrastructure (PKI) and Certificate Authority (CA).
 Instead of running complex, error-prone OpenSSL commands manually, Easy-RSA provides straightforward scripts to initialize a root CA, generate private keys, issue TLS/SSL certificates, and manage certificate revocations.
 
 This component plays an important role in the Spring Box.
@@ -825,7 +824,7 @@ EASYRSA_REQ_ORG="Remal Software"
   * `<hostname>.p12`: A PKCS#12 bundle that packages both the server certificate and its private key (along with the CA chain) into a single password-protected binary file, commonly used by Java and Spring Boot keystores.
   * `<hostname>.pem`: A Privacy-Enhanced Mail (Base64-encoded ASCII) certificate file containing the public certificate used by tools and services that expect PEM-formatted TLS credentials.
 
-  Here is an example of a successful certificate generation log: [server-certificate-generation.log](/assets/text/menu/virtualization/docker/spring-box/server-certificate-generation-log.txt){: .src-link target="_blank" rel="noopener" }
+  Here is an example of a successful certificate generation log: <img src="docs/images/icons/icon-code.png" /> [certificate-generation.log](/docs/log/certificate-generation-log.txt)
 
 * **Safe certificate transfer between the containers:**
   Once the server certificates are issued they transferred to the requested Docker container using secure file copy (`scp`).
