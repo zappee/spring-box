@@ -1046,9 +1046,9 @@ Spring Box Docker images come pre-installed with server software built directly 
 During the build process, these packages are unpacked to install the required tools and servers from official sources.
 To complete this setup, you will need the official release packages.
 
-You can download them individually from the respective product pages, or access all of them in one place via [this shared drive](https://drive.google.com/drive/u/0/folders/1RUkp1vwSX0aTdlQ2zgyOUKQexHovHY77){: target="_blank" rel="noopener" }.
+You can download them individually from the respective product pages, or access all of them in one place via [this shared drive](https://drive.google.com/drive/u/0/folders/1RUkp1vwSX0aTdlQ2zgyOUKQexHovHY77).
 
-![Remal Spring Box nstallation archives](/assets/images/menu/virtualization/docker/spring-box/remal-springbox-installation-archives.png){: .centered-image }
+![Remal Spring Box nstallation archives](docs/images/remal-springbox-installation-archives.png)
 
 #### 19.3) Build the Images
 To keep image sizes under control, you can build Spring Box images in two different ways:
