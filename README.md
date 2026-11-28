@@ -504,11 +504,10 @@ _Due to its large size, you should only use this image if your Java application 
 * **fonts-dejavu Linux package:** This is a system-level TrueType font (.ttf) required by Java graphics engines, reporting libraries (e.g., JasperReports), and PDF/Excel/Word generators (e.g., Apache POI) to render text correctly without crashing.
   If your containerized Java app tries to generate a chart, Excel sheet, or PDF without these fonts installed in the OS layer, it will crash with a `NullPointerException` or an `AWTError` stating that it cannot instantiate the font manager.
 
-### 12) <span class="rect-space color-infra"></span> HashiCorp Consul Integration
-Image name: `springbox-hashicorp-consul`
-{: .docker-link }
+### 12) <img src="docs/images/icons/box-infra.png" width="16" height="20" /> HashiCorp Consul Integration
+<img src="docs/images/icons/logo-docker.png"> Image name: `springbox-hashicorp-consul`
 
-[Source Code](https://github.com/zappee/spring-box/tree/main/docker/infrastructure/hcp-consul){: .src-link target="_blank" rel="noopener" }
+<img src="docs/images/icons/icon-code.png" /> [Source Code](docker/infrastructure/hcp-consul)
 
 In the Spring Box ecosystem, HashiCorp Consul acts as an important central component.
 This image is an extends of [OpenJDK 25 Core Runtime image](#8--java-core-runtime-images) by adding a pre-installed, and ready-to-use HashiCorp Consul on top of that image.
