@@ -846,11 +846,10 @@ EASYRSA_REQ_ORG="Remal Software"
   * **EASYRSA_KEY_SIZE** (default: `2048`): Key length in bits used when `EASYRSA_ALGO` is set to `rsa` (ignored when using `ec`, which relies on elliptic curve parameters).
   * **EASYRSA_PASS** (default: `changeit`): Password used to encrypt the Root CA private key (`ca.key`) and protect exported PKCS#12 (`.p12`) certificate bundles.
 
-### 16) <span class="rect-space color-infra"></span> Apache Tomcat 10 Image
-Image name: `springbox-tomcat-10`
-{: .docker-link }
+### 16) <img src="docs/images/icons/box-infra.png" width="16" height="20" /> Apache Tomcat 10 Image
+<img src="docs/images/icons/logo-docker.png"> Image name: `springbox-tomcat-10`
 
-[Source Code](https://github.com/zappee/spring-box/tree/main/docker/infrastructure/tomcat-10){: .src-link target="_blank" rel="noopener" }
+<img src="docs/images/icons/icon-code.png" /> [Source Code](docker/infrastructure/tomcat-10)
 
 This image is built on top of the [OpenJDK 11 Core Runtime image](#8--java-core-runtime-images) and includes a pre-installed, pre-configured Apache Tomcat 10 server.
 
