@@ -281,8 +281,8 @@ _Use this container to deploy and run your Java application as executable JAR._
 * **Prometheus analytics and visualization platform:** Features pre-configured visualization dashboards that transform raw metrics collected by Prometheus into real-time, intuitive charts.
 
   <div>
-    <img src="docs/images/prometheus_kafka-consumer-total.png" alt="Prometheus chart" style="width: 49%;" />
-    <img src="docs/images/prometheus_method-calls-total.png" alt="Prometheus table" style="width: 49%;" />
+    <img src="docs/images/prometheus_kafka-consumer-total.png" alt="Prometheus chart" />
+    <img src="docs/images/prometheus_method-calls-total.png" alt="Prometheus table" />
   </div>
 
 Here is a typical `springbox-openjdk-runner` container configuration.
