@@ -530,9 +530,9 @@ _Orchestrate your Docker container dependencies accordingly using `entrypoint: [
   * **Automated Service Registration:** Containers and microservices register themselves with Consul automatically upon startup. When an application in the Remal Box ecosystem needs to call a REST endpoint, it queries the cluster-wide Service Registry at runtime to get an active service URL. During each request, Consul returns a healthy, low-traffic instance URL.
   * **Service Discovery:** Applications running within the Remal Box ecosystem dynamically resolve REST endpoint URLs by querying the cluster-wide Service Registry at runtime. This eliminates the need for hardcoded network configurations and makes horizontal scaling of a service effortless.
 
-    ![Grafana Data Sources](/assets/images/menu/virtualization/docker/spring-box/hashicorp-consul-services.png){: .centered-image }
+    ![Grafana Data Sources](docs/images/hashicorp-consul-services.png)
 
-  * **Dynamic Application Configuration:** Key/Value pairs defined in [config.properties](https://github.com/zappee/spring-box/blob/main/projects/springbox-welcome-service/src/main/resources/config.properties){: .src-link target="_blank" rel="noopener" } are automatically inserted into the Consul Key/Value Store during container startup, allowing the Spring Boot application to read them immediately.
+  * **Dynamic Application Configuration:** Key/Value pairs defined in <img src="docs/images/icons/icon-code.png" /> [config.properties](projects/springbox-welcome-service/src/main/resources/config.properties) are automatically inserted into the Consul Key/Value Store during container startup, allowing the Spring Boot application to read them immediately.
 
     <div class="centered-image">
       <img src="/assets/images/menu/virtualization/docker/spring-box/hashicorp-consul-kv-store-1.png" alt="HashiCorp Consule K/V Store 1" style="width: 49%;" />
