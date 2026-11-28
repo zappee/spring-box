@@ -1155,7 +1155,7 @@ The Spring Box Demo is a collection of REST services that demonstrates:
 2. **Configure Docker volumes**
 
    The runnable Spring Boot `.jar` files are mounted into the *Spring Box Runner* containers via Docker `volumes`.
-   Before starting the Remal Box Demo environment, set the path to the `.jar` files by updating the `PROJECT_HOME` variable in [remal.com.env](https://github.com/zappee/spring-box/blob/main/projects/remal.com.env){: .src-link target="_blank" rel="noopener" }.
+   Before starting the Remal Box Demo environment, set the path to the `.jar` files by updating the `PROJECT_HOME` variable in <img src="docs/images/icons/icon-code.png" /> [remal.com.env](projects/remal.com.env).
 
 3. **Start the demo stack**
 
@@ -1170,7 +1170,7 @@ The Spring Box Demo is a collection of REST services that demonstrates:
 
 Whether it's a 💡 new feature, an ⚡ optimization, or a 🐛 bug report, your input makes this project better.
 
-Feel free to [open an issue](https://github.com/zappee/spring-box/issues){: target="_blank" rel="noopener" } or submit a pull request anytime!
+Feel free to [open an issue](https://github.com/zappee/spring-box/issues) or submit a pull request anytime!
 
 **Contributions and pull requests are always welcome! 🚀**
 
@@ -1204,4 +1204,4 @@ Each instance has its own separate database, and all REST endpoints sit behind a
 * **Distributed unique ID generation** using URL-friendly **Nano IDs** instead of database sequences.
 * **Cold-start initialization (New instances):** When a new service instance starts up with an empty database, it reads the historical event stream from the beginning of the Kafka topic (`auto.offset.reset=earliest`) to replay and populate its initial data, bringing its database state completely in sync with all other running instances before serving traffic.
 
-  ![How to Horizontally Scale Java Runner Containers](/assets/images/menu/virtualization/docker/spring-box/remal-springbox-scale-runner-containers.png){: .centered-image }
+  ![How to Horizontally Scale Java Runner Containers](docs/images/remal-springbox-scale-runner-containers.png)
