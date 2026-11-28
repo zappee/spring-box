@@ -187,7 +187,7 @@ _Please modify it with caution and only introduce changes that are globally requ
 
 * **Container lifecycle management**
   The `/docker.init/` and `/docker.startup/` directories manage the lifecycle of all _Spring Box_ containers.
-  Using the Linux [`run-parts`](https://www.unix.com/man_page/linux/8/run-parts/) tool, the container executes initialization and startup scripts sequentially without hardcoded filenames.
+  Using the Linux [`run-parts`](https://www.unix.com/man_page/linux/8/run-parts) tool, the container executes initialization and startup scripts sequentially without hardcoded filenames.
   While downstream layers can easily extend container behavior by adding new scripts, place files carefully to avoid filename conflicts or accidental overrides.
   * **Initialization logic:** Scripts in `docker.init` directory run only **ONCE** during the container's very first boot. They will be skipped on subsequent container restarts.
   * **Startup logic:** Scripts in `docker.startup` directory run **EVERY** time the container starts up, including after restarts and reboots.
@@ -224,11 +224,10 @@ _Please modify it with caution and only introduce changes that are globally requ
   * **SSH_PASSWORD** (default: `password`): Sets the password for the SSH user.
   * **UP_SIGNAL_PORT** (default: `1331`): Configures the specific network readiness port that opens automatically once all bootstrap initialization scripts complete, signaling to downstream containers that this service is fully ready.
 
-### 8) <span class="rect-space color-core"></span> Java Core Runtime Images
-Image name: `springbox-openjdk`
-{: .docker-link }
+### 8) <img src="docs/images/icons/box-core.png" width="16" height="20" /> Java Core Runtime Images
+<img src="docs/images/icons/logo-docker.png"> Image name: `springbox-openjdk`
 
-[Source Code](https://github.com/zappee/spring-box/tree/main/docker/core){: .src-link target="_blank" rel="noopener" }
+<img src="docs/images/icons/icon-code.png" /> [Source Code](docker/core)
 
 This image is an extends of our base [Java Base image](#7--the-spring-box-base-image).
 The platform supports production-ready runtimes for OpenJDK 11, 17, 21, and 25.
