@@ -894,11 +894,10 @@ tomcat:
   * **CATALINA_PASSWORD** (default: `password`): Password assigned to the administrator account.
   * **JAVA_OPTIONS**: JVM startup arguments passed to the Tomcat to configure initial/maximum heap memory, garbage collection behavior, and logging properties.
 
-### 17) <span class="rect-space color-monitor"></span> Prometheus Time-Series Database Server
-Image name: `springbox-prometheus`
-{: .docker-link }
+### 17) <img src="docs/images/icons/box-monitor.png" width="16" height="20" /> Prometheus Time-Series Database Server
+<img src="docs/images/icons/logo-docker.png"> Image name: `springbox-prometheus`
 
-[Source Code](https://github.com/zappee/spring-box/tree/main/docker/monitoring/prometheus){: .src-link target="_blank" rel="noopener" }
+<img src="docs/images/icons/icon-code.png" /> [Source Code](docker/monitoring/prometheus)
 
 This image is built on top of the [Spring Box Base image](#7--the-spring-box-base-image) and adds a pre-installed, ready-to-use Prometheus server.
 
@@ -914,11 +913,11 @@ Prometheus plays an important role in the Spring Boot ecosystem, helping teams m
 * **PromQL Query Language:** The built Prometheus Query Language (PromQL) lets you analyze real-time data, calculate rates, and generate custom insights for dashboards or alerts.
 * **Automated Pull-Based metric collection:** Prometheus periodically scrapes metrics from configured HTTP endpoints and automatically discovers dynamic targets in environments like Kubernetes and major cloud providers.
 * **Rules and alerting:** Define custom alert rules in PromQL and route notifications to Slack, email, or PagerDuty through the Alertmanager component.
-* **Service discovery:** Finds monitoring targets automatically or uses static configuration. • In the Spring Boot ecosystem, Prometheus integrates with HashiCorp Consul to effortlessly monitor Java applications running inside [Runner](#9--java-runner-images) containers.
+* **Service discovery:** Finds monitoring targets automatically or uses static configuration. • In the Spring Boot ecosystem, Prometheus integrates with HashiCorp Consul to effortlessly monitor Java applications running inside [Java Runner](#9--java-runner-images) containers.
 * **Visualization support:** Works with dashboards and graphing tools to help teams explore metrics.
 * **Java Spring Boot:** Prometheus integrates seamlessly with Spring Boot using _Spring Boot Actuator_ and the _Micrometer_ library.
 * **Secured Communication:** Integration with the [Private Certificate Authority (PKI)](#15--private-certificate-authority-pki-server) ensures that all communication channels between Prometheus and Java applications use encrypted HTTPS connections.
-* **Remal Spring Box Integration:** Prometheus automatically scrapes metrics from all Docker containers, services, and hosts registered in the *Spring Box Service Registry*, letting you monitor Spring Boot applications out of the box with zero extra code. Note that the scrape interval is set to an aggressive `1s` for responsive local testing in the [prometheus.yml](https://github.com/zappee/spring-box/blob/main/docker/monitoring/prometheus/config/prometheus.yml){: .src-link target="_blank" rel="noopener" }, we recommend increasing this to `15s` in production to avoid high CPU overhead.
+* **Remal Spring Box Integration:** Prometheus automatically scrapes metrics from all Docker containers, services, and hosts registered in the *Spring Box Service Registry*, letting you monitor Spring Boot applications out of the box with zero extra code. Note that the scrape interval is set to an aggressive `1s` for responsive local testing in the <img src="docs/images/icons/icon-code.png" /> [prometheus.yml](docker/monitoring/prometheus/config/prometheus.yml), we recommend increasing this to `15s` in production to avoid high CPU overhead.
 
 Here is a typical Docker Compose configuration:
 ```yaml
@@ -943,12 +942,12 @@ prometheus:
 
 The chart on the left below shows the total number of REST calls over a one-minute time frame within the Spring Box Demo environment, while the chart on the right breaks down the total REST calls by Docker container (instance).
 
-<div class="centered-image">
-  <img src="/assets/images/menu/virtualization/docker/spring-box/prometheus_round+sum+increase_method_calls-total.png" alt="Prometheus chart" style="width: 49%;" />
-  <img src="/assets/images/menu/virtualization/docker/spring-box/prometheus_round+sum-by-instance+instance-increase_method-calls-total.png" alt="Prometheus chart" style="width: 49%;" />
+<div>
+  <img src="docs/images/prometheus_round+sum+increase_method_calls-total.png" alt="Prometheus chart" style="width: 49%;" />
+  <img src="docs/images/prometheus_round+sum-by-instance+instance-increase_method-calls-total.png" alt="Prometheus chart" style="width: 49%;" />
 </div>
 
-All network traffic behind these charts comes from the [traffic generator script](https://github.com/zappee/spring-box/blob/65-update-readme/projects/bin/traffic-generator.sh){: .src-link target="_blank" rel="noopener" },
+All network traffic behind these charts comes from the <img src="docs/images/icons/icon-code.png" /> [traffic generator script](projects/bin/traffic-generator.sh).
 For details on setting up the underlying Docker environment, see [Running the Spring Boot Demo](#20-running-the-spring-boot-demo).
 
 #### 17.2) Configuration highlights
