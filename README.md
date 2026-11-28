@@ -8,11 +8,7 @@
 
 ![GitHub Repo stars](https://img.shields.io/github/stars/zappee/spring-box?style=flat)
 
-## Table of Contents
-
 <!-- TOC -->
-  * [☁️ Spring Box: Ultimate Spring Boot Runner](#-spring-box-ultimate-spring-boot-runner)
-      * [⭐⭐ Like this project? Support my work by giving it a star on GitHub ⭐⭐](#-like-this-project-support-my-work-by-giving-it-a-star-on-github-)
   * [Table of Contents](#table-of-contents)
     * [1) Overview](#1--overview)
     * [2) Quick Start (TL;DR)](#2-quick-start-tldr)
