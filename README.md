@@ -961,11 +961,10 @@ For details on setting up the underlying Docker environment, see [Running the Sp
   * **PROMETHEUS_LOG** (default: `/var/log/prometheus.log`): File path where standard runtime and error logs are written.
   * **PROMETHEUS_STORAGE** (default: `/opt/prometheus/data`): Directory path for Prometheus's local Time Series Database (TSDB) where scraped metrics data is persisted.
 
-### 18) <span class="rect-space color-monitor"></span> Grafana
-Image name: `springbox-grafana`
-{: .docker-link }
+### 18) <img src="docs/images/icons/box-monitor.png" width="16" height="20" /> Grafana
+<img src="docs/images/icons/logo-docker.png"> Image name: `springbox-grafana`
 
-[Source Code](https://github.com/zappee/spring-box/tree/main/docker/monitoring/grafana){: .src-link target="_blank" rel="noopener" }
+<img src="docs/images/icons/icon-code.png" /> [Source Code](docker/monitoring/grafana)
 
 This image is built on top of the [Spring Box Base image](#7--the-spring-box-base-image) and adds a pre-installed, ready-to-use Grafana platform.
 
