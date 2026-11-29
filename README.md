@@ -1190,6 +1190,8 @@ The Spring Box Demo is a collection of REST services that demonstrates:
 
 ### 21) 🤝 Contributing
 
+<a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
 Whether it's a 💡 new feature, an ⚡ optimization, or a 🐛 bug report, your input makes this project better.
 
 Feel free to [open an issue](https://github.com/zappee/spring-box/issues) or submit a pull request anytime!
