@@ -3,8 +3,9 @@
 All notable changes to this project will be documented in this file.
 
 ## [0.8.1] - dd/mm/2027
+
 #### Updates
-* Add a `Buy me a coffee` button
+* [#95](https://github.com/zappee/spring-box/issues/95): Add` Buy me a coffee` buttons to the documentation page.
 
 ## [0.8.0] - 29/Nov/2026
 
