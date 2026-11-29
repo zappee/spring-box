@@ -33,7 +33,9 @@
 * [Appendix 1) How to Horizontally Scale Java Runner Containers](#appendix-1-how-to-horizontally-scale-java-runner-containers)
 
 ---
+
 <a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
 ---
 
 ### 1) Overview
