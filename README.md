@@ -34,6 +34,10 @@
 
 ---
 
+<a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
+---
+
 ### 1) Overview
 The **Remal Spring Box** is an open-source development and production platform engineered to simplify the creation, deployment, and monitoring of Java and Spring Boot applications.
 It eliminates enterprise boilerplate by offering a fully integrated environment featuring containerized runtimes, databases supporting the database-per-service pattern, data streaming, cluster wide caching, service discovery, centralized configuration, application security, and real-time operational metrics.
@@ -1189,6 +1193,8 @@ The Spring Box Demo is a collection of REST services that demonstrates:
    * Delete all Remal images, stopped Remal containers, and used Docker volumes in one shot: `./sb.sh wxy`
 
 ### 21) 🤝 Contributing
+
+<a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 Whether it's a 💡 new feature, an ⚡ optimization, or a 🐛 bug report, your input makes this project better.
 
