@@ -1,12 +1,13 @@
 ## ☁️ Spring Box: Ultimate Spring Boot Runner
 
+![GitHub Repo stars](https://img.shields.io/github/stars/zappee/spring-box?style=flat)
 ![GitHub top language](https://img.shields.io/github/languages/top/zappee/spring-box)
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/spring-box)
 ![GitHub Release](https://img.shields.io/github/v/release/zappee/spring-box)
 
 #### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/spring-box) ⭐⭐
 
-![GitHub Repo stars](https://img.shields.io/github/stars/zappee/spring-box?style=flat)
+<a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 ## Table of Contents
 * [1) Overview](#1-overview)
@@ -31,10 +32,6 @@
 * [20) Running the Spring Boot Demo](#20-running-the-spring-boot-demo)
 * [21) 🤝 Contributing](#21--contributing)
 * [Appendix 1) How to Horizontally Scale Java Runner Containers](#appendix-1-how-to-horizontally-scale-java-runner-containers)
-
----
-
-<a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 ---
 
