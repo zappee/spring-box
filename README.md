@@ -11,7 +11,7 @@
 
 ## Table of Contents
 * [1) Overview](#1-overview)
-* [2) 🚀 Quick Start (TL;DR)](#2-quick-start-tldr)
+* [2) 🚀 Quick Start (TL;DR)](#2--quick-start-tldr)
 * [3) Context & Problem Statement](#3-context--problem-statement)
 * [4) The Remal Solution](#4-the-remal-solution)
 * [5) Key Benefits](#5-key-benefits)
