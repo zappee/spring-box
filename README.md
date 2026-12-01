@@ -11,7 +11,7 @@
 
 ## Table of Contents
 * [1) Overview](#1-overview)
-* [2) Quick Start (TL;DR)](#2-quick-start-tldr)
+* [2) 🚀 Quick Start (TL;DR)](#2-quick-start-tldr)
 * [3) Context & Problem Statement](#3-context--problem-statement)
 * [4) The Remal Solution](#4-the-remal-solution)
 * [5) Key Benefits](#5-key-benefits)
@@ -43,7 +43,7 @@
 The **Remal Spring Box** is an open-source development and production platform engineered to simplify the creation, deployment, and monitoring of Java and Spring Boot applications.
 It eliminates enterprise boilerplate by offering a fully integrated environment featuring containerized runtimes, databases supporting the database-per-service pattern, data streaming, cluster wide caching, service discovery, centralized configuration, application security, and real-time operational metrics.
 
-### 2) Quick Start (TL;DR)
+### 2) 🚀 Quick Start (TL;DR)
 
 #### 2.1) Spring Boot Integration Quick Start
 To enable *Spring Box* features in your Java project, apply this minimal Spring Boot configuration:
