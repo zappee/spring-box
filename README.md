@@ -52,9 +52,9 @@ It eliminates enterprise boilerplate by offering a fully integrated environment 
 * Automatic registration with the Service Registry.
 
 **A minimal `Spring Box` environment includes the following containers:**
-* Java Runner: Runs your Spring Boot application (e.g., `springbox-openjdk-25-postgres-runner`).
-* Private Certificate Authority (PKI): Issues server certificates (`springbox-private-ca`).
-* Service Registry & Configuration Management: Registers REST endpoint URLs and manages centralized application configuration (`springbox-hashicorp-consul`).
+* *Java Runner:* Runs your Spring Boot application (e.g., `springbox-openjdk-25-postgres-runner`).
+* *Private Certificate Authority (PKI):* Issues server certificates (`springbox-private-ca`).
+* *Service Registry & Configuration Management:* Registers REST endpoint URLs and manages centralized application configuration (`springbox-hashicorp-consul`).
 * *Prometheus:* Monitors the performance of your applications and REST endpoints (`springbox-prometheus`).
 * *Hazelcast Cache Platform (Optional):* Provides distributed caching (springbox-hazelcast).
 
