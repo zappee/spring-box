@@ -5,7 +5,8 @@ All notable changes to this project will be documented in this file.
 ## [0.8.1] - dd/mm/2027
 
 #### Updates
-* [#95](https://github.com/zappee/spring-box/issues/95): Add `Buy me a coffee` buttons to the documentation page.
+* [#95](https://github.com/zappee/spring-box/issues/95): Add `Buy me a coffee` buttons to the documentation.
+* [#97](https://github.com/zappee/spring-box/issues/97): Add `Spring Boot Integration Quick Start` guide to the  documentation.
 
 ## [0.8.0] - 29/Nov/2026
 

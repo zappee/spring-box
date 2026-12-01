@@ -44,9 +44,23 @@ The **Remal Spring Box** is an open-source development and production platform e
 It eliminates enterprise boilerplate by offering a fully integrated environment featuring containerized runtimes, databases supporting the database-per-service pattern, data streaming, cluster wide caching, service discovery, centralized configuration, application security, and real-time operational metrics.
 
 ### 2) Quick Start (TL;DR)
-Already familiar with *Docker* and *Remal Spring Box* and want to jump straight into running the *Spring Box Demo*?
 
-**Follow these steps:**
+#### 2.1) Spring Boot Integration Quick Start
+To enable *Spring Box* features in your Java project, apply this minimal Spring Boot configuration:
+* HTTPS enabled for Embedded Tomcat.
+* Spring Boot health check endpoints enabled.
+* Automatic registration with the Service Registry.
+
+A minimal `Spring Box` environment includes the following containers:
+* **Java Runner:** Runs your Spring Boot application (e.g., `springbox-openjdk-25-postgres-runner`).
+* **Private Certificate Authority (PKI):** Issues server certificates (`springbox-private-ca`).
+* **Service Registry & Configuration Management:** Registers REST endpoint URLs and manages centralized application configuration (`springbox-hashicorp-consul`).
+* **Prometheus:** Monitors the performance of your applications and REST endpoints (`springbox-prometheus`).
+* **Hazelcast Cache Platform (Optional):** Provides distributed caching (springbox-hazelcast).
+
+#### 2.2) Spring Box Demo Quick Start
+Already familiar with *Docker* and *Remal Spring Box* and want to jump straight into running the *Spring Box Demo*?
+Follow these steps:
 1. **Clone the repository**
 
    ```bash
@@ -138,6 +152,7 @@ This lets start-ups and small-to-medium teams to eliminate configuration overhea
 * **Instant observability:**  Built-in time- and counter-based telemetry dashboards to measure real-time endpoint latency, call volumes, and Kafka consumption rates for strict SLA reporting.
 * **Architecture evolution:** Designed for zero-downtime scalability. The platform’s modular nature allows you to easily scale services horizontally or vertically, or swap out infrastructure components entirely as your application traffic and business needs grow.
 * **Configuration management:** The integrated _Distributed Key/Value Store_ acts as a single source of truth for runtime configurations, making it effortless to manage environment states and synchronize changes across all active instances.
+* **Service Reristry:** Requires zero code changes in your Spring Boot application for service registration to work. This pre-configured registry maintains a real-time directory of services, REST endpoints, and health statuses. Using the service registry eliminates the need to hardcode or manage service hostnames and ports in your applications. Whenever you need to call an external endpoint within the ecosystem, you simply retrieve its physical URL from the real-time registry.
 * **Distributed Caching:** The built-in, cluster-wide Hazelcast-based distributed cache solution offered by _Spring-Box_ simplifies the implementation of lightning-fast REST services. It can be used to maintain a persistent request context across separate instances. You can significantly reduce database load by utilizing different caching strategies. By pairing _Spring-Box_ with the _Bucket4j_ library, you can easily implement robust, multi-instance, IP-based rate limiting (throttling) and circuit breakers to protect your API endpoints against DDoS attacks.
   The Hazelcast-based architecture supports three different caching mechanisms: _Embedded Cache_, _Client-Server topology_, and _Near-Cache_:
 
