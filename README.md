@@ -90,8 +90,29 @@ logging.level.com.remal=DEBUG
 </dependency>
 ```
 
-##### 2.2.4) Automatic service registration
+##### 2.2.4) Automatic service registration with HashiCorp Consul
+* pom.xml
+  ```xml
+  <dependency>
+    <groupId>org.springframework.cloud</groupId>
+    <artifactId>spring-cloud-starter-consul-discovery</artifactId>
+  </dependency>
+  ```
 
+* application.properties
+```properties
+# HashiCorp consul
+spring.cloud.consul.host=${CONSUL_SERVER_HOSTNAME}
+spring.cloud.consul.port=8500
+spring.cloud.consul.discovery.instance-id=${FQDN}
+spring.cloud.consul.discovery.tags=service,${spring.application.version}
+spring.cloud.consul.discovery.scheme=https
+spring.cloud.consul.discovery.health-check-interval=2s
+spring.cloud.consul.discovery.health-check-timeout=2s
+spring.cloud.consul.discovery.health-check-critical-timeout=10s
+spring.cloud.consul.discovery.query-passing=true
+spring.cloud.consul.config.enabled=false
+```
 
 #### 2.2) Spring Box Demo Quick Start
 Already familiar with *Docker* and *Remal Spring Box* and want to jump straight into running the *Spring Box Demo*?
