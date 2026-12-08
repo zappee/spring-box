@@ -46,17 +46,17 @@ It eliminates enterprise boilerplate by offering a fully integrated environment 
 ### 2) 🚀 Quick Start (TL;DR)
 
 #### 2.1) Spring Boot Integration Quick Start
-**A minimal `Spring Box` environment includes the following containers:**
+A minimal `Spring Box` environment includes the following containers:
 * **Java Runner:** Runs your Spring Boot application (e.g., `springbox-openjdk-25-postgres-runner`).
 * **Private Certificate Authority (PKI):** Issues server certificates (`springbox-private-ca`).
 * **Service Registry & Configuration Management:** Registers REST endpoint URLs and manages centralized application configuration (`springbox-hashicorp-consul`).
 * **Prometheus:** Monitors the performance of your applications and REST endpoints (`springbox-prometheus`).
 * **Hazelcast Cache Platform (Optional):** Provides distributed caching (springbox-hazelcast).
 
-**To enable *Spring Box* features in your Java project, apply this minimal Spring Boot configuration:**
+To enable *Spring Box* features in your Java project, apply this minimal Spring Boot configuration:
 * HTTPS enabled for embedded Tomcat.
 * Log configuration
-* Spring Boot **health check** endpoints enabled.
+* Spring Boot Health Check endpoints enabled.
 * Automatic registration with the Service Registry.
 * Hazelcast enabled for Spring Boot application.
 
