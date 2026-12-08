@@ -55,7 +55,7 @@ A minimal `Spring Box` environment includes the following containers:
 
 To enable *Spring Box* features in your Java project, apply this minimal Spring Boot configuration:
 * HTTPS enabled for embedded Tomcat.
-* Log configuration
+* Application log configuration.
 * Spring Boot Health Check endpoints enabled.
 * Automatic registration with the Service Registry.
 * Hazelcast enabled for Spring Boot application.
