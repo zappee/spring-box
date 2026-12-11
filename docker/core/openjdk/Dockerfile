@@ -3,7 +3,7 @@
 #
 # Credits:
 #   Contact:   arnold.somogyi@gmail.com
-#   Copyright: Copyright (c) 2020-2026 Remal Software
+#   Copyright: Copyright (c) 2020-2027 Remal Software
 #
 #   This work is licensed under the Creative Commons Attribution-
 #   NonCommercial 4.0 International License. To view a copy of this license,

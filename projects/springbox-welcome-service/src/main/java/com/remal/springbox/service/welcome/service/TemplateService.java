@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020-2026 Remal Software. All rights reserved.
+ * Copyright (c) 2020-2027 Remal Software. All rights reserved.
  * Contact: arnold.somogyi@gmail.com
  *
  * This work is licensed under the Creative Commons Attribution-
