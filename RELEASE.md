@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.8.2] - dd/mm/yyyy (snapshot)
+
+#### Updates
+* [#102](https://github.com/zappee/spring-box/issues/102): The `JAVA_OPTS` value in the `openjdk-runner` image has a trailing newline. Remove it.
+
 ## [0.8.1] - 08/Dec/2026
 
 #### Updates
