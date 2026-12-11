@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file.
 
 #### Updates
 * [#102](https://github.com/zappee/spring-box/issues/102): The `JAVA_OPTS` value in the `openjdk-runner` image has a trailing newline. Remove it.
+* [#103](https://github.com/zappee/spring-box/issues/103): Update JVM debug port from `8000` to `5005` in docs and Dockerfiles to match the recent code change.
 
 ## [0.8.1] - 08/Dec/2026
 

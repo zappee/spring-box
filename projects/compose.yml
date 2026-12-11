@@ -7,7 +7,7 @@ services:
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
         ports:
             - "14112:22"   # SSH
-            - "14113:8000" # JVM debug
+            - "14113:5005" # JVM debug
             - "14114:8443" # HTTPS
             - "14115:5432" # Postgres
         environment:
@@ -46,7 +46,7 @@ services:
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
         ports:
             - "14122:22"   # SSH
-            - "14123:8000" # JVM debug
+            - "14123:5005" # JVM debug
             - "14124:8443" # HTTPS
             - "14125:5432" # Postgres
         environment:
@@ -86,7 +86,7 @@ services:
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
         ports:
             - "14212:22"   # SSH
-            - "14213:8000" # JVM debug
+            - "14213:5005" # JVM debug
             - "14214:8443" # HTTPS
         environment:
             PKI_HOST: pki.${DOMAIN_NAME}
@@ -120,7 +120,7 @@ services:
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
         ports:
             - "14312:22"   # SSH
-            - "14313:8000" # JVM debug
+            - "14313:5005" # JVM debug
             - "14314:8443" # HTTPS
         environment:
             PKI_HOST: pki.${DOMAIN_NAME}
@@ -163,7 +163,7 @@ services:
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
         ports:
             - "14412:22"   # SSH
-            - "14413:8000" # JVM debug
+            - "14413:5005" # JVM debug
             - "14414:8443" # HTTPS
             - "14415:5432" # Postgres
         environment:
@@ -212,7 +212,7 @@ services:
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
         ports:
             - "14512:22"   # SSH
-            - "14513:8000" # JVM debug
+            - "14513:5005" # JVM debug
             - "14514:8443" # HTTPS
         environment:
             PKI_HOST: pki.${DOMAIN_NAME}
@@ -247,7 +247,7 @@ services:
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
         ports:
             - "14522:22"   # SSH
-            - "14523:8000" # JVM debug
+            - "14523:5005" # JVM debug
             - "14524:8443" # HTTPS
         environment:
             PKI_HOST: pki.${DOMAIN_NAME}

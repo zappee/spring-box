@@ -113,7 +113,7 @@ services:
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
         ports:
             - "14212:22"   # SSH
-            - "14213:8000" # JVM debug
+            - "14213:5005" # JVM debug
             - "14214:8443" # HTTPS
         environment:
             - PKI_HOST=pki.${DOMAIN_NAME}
@@ -132,7 +132,7 @@ services:
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
         ports:
             - "14112:22"   # SSH
-            - "14113:8000" # JVM debug
+            - "14113:5005" # JVM debug
             - "14114:8443" # HTTPS
             - "14115:5432" # Postgres
         environment:
