@@ -16,7 +16,7 @@
 services:
     # ----- Private Certificate Authority Server -------------------------------
     pki:
-        image: springbox-private-ca:0.8.0
+        image: springbox-private-ca:0.8.2
         container_name: pki.${DOMAIN_NAME}
         hostname: pki.${DOMAIN_NAME}
         ports:
@@ -32,7 +32,7 @@ services:
 
     # ----- Hazelcast ----------------------------------------------------------
     hazelcast:
-        image: springbox-hazelcast:0.8.0
+        image: springbox-hazelcast:0.8.2
         container_name: hazelcast.${DOMAIN_NAME}
         hostname: hazelcast.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "pki.${DOMAIN_NAME}"]
@@ -47,7 +47,7 @@ services:
 
     # ----- HashiCorp Vault ----------------------------------------------------
     vault:
-        image: springbox-vault:0.8.0
+        image: springbox-vault:0.8.2
         container_name: vault.${DOMAIN_NAME}
         hostname: vault.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "pki.${DOMAIN_NAME}"]
@@ -61,7 +61,7 @@ services:
 
     # ----- HashiCorp Consul ---------------------------------------------------
     consul:
-        image: springbox-consul-for-java-25:0.8.0
+        image: springbox-consul-for-java-25:0.8.2
         container_name: consul.${DOMAIN_NAME}
         hostname: consul.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "pki.${DOMAIN_NAME}"]
@@ -75,7 +75,7 @@ services:
 
     # ----- Monitoring: Prometheus ---------------------------------------------
     prometheus:
-        image: springbox-prometheus:0.8.0
+        image: springbox-prometheus:0.8.2
         container_name: prometheus.${DOMAIN_NAME}
         hostname: prometheus.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -90,7 +90,7 @@ services:
 
     # ----- Monitoring: Grafana ------------------------------------------------
     grafana:
-        image: springbox-grafana:0.8.0
+        image: springbox-grafana:0.8.2
         container_name: grafana.${DOMAIN_NAME}
         hostname: grafana.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -107,7 +107,7 @@ services:
 
     # ----- Services -----------------------------------------------------------
     echo-service:
-        image: springbox-java-25-runner:0.8.0
+        image: springbox-java-25-runner:0.8.2
         container_name: welcome-service.${DOMAIN_NAME}
         hostname: welcome-service.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -126,7 +126,7 @@ services:
             - $HOME/dev/workspace/java/remal/volumes/service-hello:/jar-to-run
 
     user-service:
-        image: springbox-java-25-postgres-runner:0.8.0
+        image: springbox-java-25-postgres-runner:0.8.2
         container_name: user-service.${DOMAIN_NAME}
         hostname: user-service.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]

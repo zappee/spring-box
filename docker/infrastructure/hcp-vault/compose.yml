@@ -1,7 +1,7 @@
 services:
     # ----- HashiCorp Vault ------------------------------------------------------------------------
     vault:
-        image: springbox-hashicorp-vault:0.8.0
+        image: springbox-hashicorp-vault:0.8.2
         container_name: vault.${DOMAIN_NAME}
         hostname: vault.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "pki.${DOMAIN_NAME}"]
@@ -22,7 +22,7 @@ services:
 
     # ----- Private Certificate Authority Server --------------------------------------------------
     pki:
-        image: springbox-private-ca:0.8.0
+        image: springbox-private-ca:0.8.2
         container_name: pki.${DOMAIN_NAME}
         hostname: pki.${DOMAIN_NAME}
         ports:

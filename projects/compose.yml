@@ -1,7 +1,7 @@
 services:
     # ----- user-services -------------------------------------------------------------------------
     user-service-1:
-        image: springbox-openjdk-25-postgres-runner:0.8.0
+        image: springbox-openjdk-25-postgres-runner:0.8.2
         container_name: user-service-1.${DOMAIN_NAME}
         hostname: user-service-1.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -40,7 +40,7 @@ services:
             - user-service-1-data:/var/lib/postgresql/data
 
     user-service-2:
-        image: springbox-openjdk-21-postgres-runner:0.8.0
+        image: springbox-openjdk-21-postgres-runner:0.8.2
         container_name: user-service-2.${DOMAIN_NAME}
         hostname: user-service-2.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -80,7 +80,7 @@ services:
 
     # ----- welcome-services ----------------------------------------------------------------------
     welcome-service-1:
-        image: springbox-openjdk-25-runner:0.8.0
+        image: springbox-openjdk-25-runner:0.8.2
         container_name: welcome-service-1.${DOMAIN_NAME}
         hostname: welcome-service-1.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -114,7 +114,7 @@ services:
 
     # ----- kafka-producer-services ---------------------------------------------------------------
     kafka-producer-service-1:
-        image: springbox-openjdk-25-runner:0.8.0
+        image: springbox-openjdk-25-runner:0.8.2
         container_name: kafka-producer-service-1.${DOMAIN_NAME}
         hostname: kafka-producer-service-1.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -157,7 +157,7 @@ services:
 
     # ----- kafka-consumer-services ---------------------------------------------------------------
     kafka-consumer-service-1:
-        image: springbox-openjdk-25-postgres-runner:0.8.0
+        image: springbox-openjdk-25-postgres-runner:0.8.2
         container_name: kafka-consumer-service-1.${DOMAIN_NAME}
         hostname: kafka-consumer-service-1.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -206,7 +206,7 @@ services:
 
     # ----- hazelcast-counter-services ------------------------------------------------------------
     hazelcast-counter-service-1:
-        image: springbox-openjdk-25-runner:0.8.0
+        image: springbox-openjdk-25-runner:0.8.2
         container_name: hazelcast-counter-service-1.${DOMAIN_NAME}
         hostname: hazelcast-counter-service-1.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -241,7 +241,7 @@ services:
             - ${PROJECT_HOME}/volumes/hazelcast-counter-service-1/heap-dump:/heap-dump
 
     hazelcast-counter-service-2:
-        image: springbox-openjdk-25-runner:0.8.0
+        image: springbox-openjdk-25-runner:0.8.2
         container_name: hazelcast-counter-service-2.${DOMAIN_NAME}
         hostname: hazelcast-counter-service-2.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -277,7 +277,7 @@ services:
 
     # ----- HashiCorp Consul ----------------------------------------------------------------------
     consul:
-        image: springbox-hashicorp-consul:0.8.0
+        image: springbox-hashicorp-consul:0.8.2
         container_name: consul.${DOMAIN_NAME}
         hostname: consul.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "pki.${DOMAIN_NAME}"]
@@ -295,7 +295,7 @@ services:
 
     # ----- Grafana monitoring --------------------------------------------------------------------
     grafana:
-        image: springbox-grafana:0.8.0
+        image: springbox-grafana:0.8.2
         container_name: grafana.${DOMAIN_NAME}
         hostname: grafana.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "prometheus.${DOMAIN_NAME}"]
@@ -314,7 +314,7 @@ services:
 
     # ----- Prometheus monitoring -----------------------------------------------------------------
     prometheus:
-        image: springbox-prometheus:0.8.0
+        image: springbox-prometheus:0.8.2
         container_name: prometheus.${DOMAIN_NAME}
         hostname: prometheus.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -333,7 +333,7 @@ services:
 
     # ----- Hazelcast -----------------------------------------------------------------------------
     hazelcast-1:
-        image: springbox-hazelcast:0.8.0
+        image: springbox-hazelcast:0.8.2
         container_name: hazelcast-1.${DOMAIN_NAME}
         hostname: hazelcast-1.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "pki.${DOMAIN_NAME}"]
@@ -351,7 +351,7 @@ services:
             - springbox-net
 
     hazelcast-2:
-        image: springbox-hazelcast:0.8.0
+        image: springbox-hazelcast:0.8.2
         container_name: hazelcast-2.${DOMAIN_NAME}
         hostname: hazelcast-2.${DOMAIN_NAME}
         entrypoint: ["/wait-for-container.sh", "pki.${DOMAIN_NAME}"]
@@ -665,7 +665,7 @@ services:
 
     # ----- Private Certificate Authority Server --------------------------------------------------
     pki:
-        image: springbox-private-ca:0.8.0
+        image: springbox-private-ca:0.8.2
         container_name: pki.${DOMAIN_NAME}
         hostname: pki.${DOMAIN_NAME}
         ports:

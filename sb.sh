@@ -17,7 +17,7 @@
 #   purposes, provided you give appropriate credit and do not use the material
 #   for commercial gain.
 # ******************************************************************************
-IMAGE_TAG="0.8.0"
+IMAGE_TAG="0.8.2"
 ENVIRONMENT_FILE="remal.com.env"
 BUILD_TYPE="slim"  #  slim | fat
 PUSH_IMAGE="false" # true | false
