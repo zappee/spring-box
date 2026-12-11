@@ -47,17 +47,27 @@ jar_runner() {
   jar_file="${jar_files[0]}"
   app_name="${jar_file##*/}"
 
-  local jvm_params
+  local opts="${JAVA_OPTS:-}"
+  opts="${opts%$'\n'}"
+
+  local -a opts_array jvm_params
+  jvm_params=("-Dapp.name=$app_name")
+
+  if [[ -n "$opts" ]]; then
+    read -r -a opts_array <<< "$opts"
+    jvm_params+=("${opts_array[@]}")
+  fi
+
   if [[ "${JAVA_DEBUG^^}" == "TRUE" && -n "$JAVA_DEBUG_PORT" ]]; then
-    jvm_params="-Dapp.name=$app_name $JAVA_OPTS -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:$JAVA_DEBUG_PORT"
-  else
-    jvm_params="-Dapp.name=$app_name $JAVA_OPTS"
+    printf "%s | [DEBUG] JAVA_DEBUG is enabled, configuring remote debugging on port %s...\n" "$(date +"%Y-%m-%d %H:%M:%S")" "$JAVA_DEBUG_PORT"
+    jvm_params+=("-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:$JAVA_DEBUG_PORT")
   fi
 
   printf "%s | [INFO ] Preparing to execute '%s' JAR file...\n" "$(date +"%Y-%m-%d %H:%M:%S")" "$jar_file"
   printf "%s | [DEBUG]                JAVA_DEBUG: '%s'\n" "$(date +"%Y-%m-%d %H:%M:%S")" "$JAVA_DEBUG"
   printf "%s | [DEBUG]           JAVA_DEBUG_PORT: '%s'\n" "$(date +"%Y-%m-%d %H:%M:%S")" "$JAVA_DEBUG_PORT"
-  printf "%s | [DEBUG]                JVM PARAMS: '%s'\n" "$(date +"%Y-%m-%d %H:%M:%S")" "$jvm_params"
+  printf "%s | [DEBUG]                 JAVA_OPTS: '%s'\n" "$(date +"%Y-%m-%d %H:%M:%S")" "$opts"
+  printf "%s | [DEBUG]                JVM PARAMS: '%s'\n" "$(date +"%Y-%m-%d %H:%M:%S")" "${jvm_params[*]}"
   printf "%s | [DEBUG]                  JAR_HOME: '%s'\n" "$(date +"%Y-%m-%d %H:%M:%S")" "$JAR_HOME"
   printf "%s | [DEBUG]                  JAR FILE: '%s'\n" "$(date +"%Y-%m-%d %H:%M:%S")" "$jar_file"
   printf "%s | [DEBUG]                  app.name: '%s'\n" "$(date +"%Y-%m-%d %H:%M:%S")" "$app_name"
@@ -67,7 +77,7 @@ jar_runner() {
 
   cd "$JAR_HOME" || { echo "Error while trying to change directory from $(pwd) to $JAR_HOME"; exit 1; }
   printf "%s | [INFO ] Executing the %s Java application...\n" "$(date +"%Y-%m-%d %H:%M:%S")" "$jar_file"
-  java $jvm_params -jar "$jar_file" 2>&1 &
+  java "${jvm_params[@]}" -jar "$jar_file" 2>&1 &
 
   wait_for_http_response "$HEALTH_CHECK" "$HEALTH_CHECK_URI" "$HEALTH_CHECK_CONTENT"
 }
