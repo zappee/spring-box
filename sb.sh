@@ -7,7 +7,7 @@
 #
 # Credits:
 #   Contact:   arnold.somogyi@gmail.com
-#   Copyright: Copyright (c) 2020-2026 Remal Software
+#   Copyright: Copyright (c) 2020-2027 Remal Software
 #
 #   This work is licensed under the Creative Commons Attribution-
 #   NonCommercial 4.0 International License. To view a copy of this license,
@@ -17,7 +17,7 @@
 #   purposes, provided you give appropriate credit and do not use the material
 #   for commercial gain.
 # ******************************************************************************
-IMAGE_TAG="0.8.0"
+IMAGE_TAG="0.8.2"
 ENVIRONMENT_FILE="remal.com.env"
 BUILD_TYPE="slim"  #  slim | fat
 PUSH_IMAGE="false" # true | false
@@ -366,7 +366,7 @@ function show_help() {
     print_task_full_name "z" "Show running container logs"
     printf "\n%s\n" "Credits:"
     printf "  %s\n" "Contact:   arnold.somogyi@gmail.com"
-    printf "  %s\n\n" "Copyright: Copyright (c) 2020-2026 Remal Software"
+    printf "  %s\n\n" "Copyright: Copyright (c) 2020-2027 Remal Software"
     printf "  %s\n" "This work is licensed under the Creative Commons Attribution-"
     printf "  %s\n" "NonCommercial 4.0 International License. To view a copy of this license,"
     printf "  %s\n\n" "visit: https://creativecommons.org"

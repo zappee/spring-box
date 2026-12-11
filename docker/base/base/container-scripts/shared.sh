@@ -4,7 +4,7 @@
 #
 # Credits:
 #   Contact:   arnold.somogyi@gmail.com
-#   Copyright: Copyright (c) 2020-2026 Remal Software
+#   Copyright: Copyright (c) 2020-2027 Remal Software
 #
 #   This work is licensed under the Creative Commons Attribution-
 #   NonCommercial 4.0 International License. To view a copy of this license,
@@ -298,7 +298,7 @@ function show_ready_message() {
   printf "%s | [DEBUG] | '_ \\ / _\` / __|   | '_ \\ / _ \\/ _ \\ '_ \\    / __| __/ _\` | \\'__| __/ _ \\/ _\` |\n" "$timestamp"
   printf "%s | [DEBUG] | | | | (_| \__ \   | |_) |  __/  __/ | | |   \__ \ || (_| | |  | ||  __/ (_| |\n" "$timestamp"
   printf "%s | [DEBUG] |_| |_|\__,_|___/   |_.__/ \___|\___|_| |_|   |___/\__\__,_|_|   \__\___|\__,_|\n" "$timestamp"
-  printf "%s | [DEBUG] Copyright (c) 2020-2026 Remal Software. All rights reserved.\n" "$timestamp"
+  printf "%s | [DEBUG] Copyright (c) 2020-2027 Remal Software. All rights reserved.\n" "$timestamp"
 }
 
 # ------------------------------------------------------------------------------
